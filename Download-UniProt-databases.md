@@ -20,7 +20,7 @@ $ download_from_uniprot Alveolata 33090 fasta
 ```
 
 
-Detailed help:
+### Usage:
 
 ```console
 $ download_from_uniprot -h
