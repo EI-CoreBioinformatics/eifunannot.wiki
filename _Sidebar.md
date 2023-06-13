@@ -3,3 +3,4 @@
 
 Running eifunannot
 - [eifunannot configure](../wiki/eifunannot-configure)
+- [eifunannot run](../wiki/eifunannot-run)
