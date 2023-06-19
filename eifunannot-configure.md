@@ -20,6 +20,17 @@ Configure complete.
 
 You might need to configure the above files based on your input
 
+:exclamation: **IMPORTANT NOTE:**  
+> ### Configure `run_config.yaml` paths to use the `/ei/public/..` location
+> The default location of the config files points to the `/ei/cb/..` area and access to `/ei/cb/..` is limited.  
+> Please use the `sed` command below to update the `run_config.yaml` to use the `/ei/public/..` location.
+> ```Console
+> /path/to/workdir
+> $ sed -i.bkp -e 's:/ei/cb/common/Databases/ahrd/3.3.3/src/AHRD-3.3.3:/ei/public/databases/eifunannot/AHRD-3.3.3:g' -e 's:/ei/cb/common/Databases/ahrd/3.3.3/27Nov2018:/ei/public/databases/eifunannot/reference/27Nov2018:g' run_config.yaml
+> ```
+> The above `sed` command will create a backup file with the original configuration (`run_config.yaml.bkp`) and a new file (`run_config.yaml`) which you can use downstream.  
+> Please continue with the below steps.
+
 ### - run_config.yaml
 The main file you need to configure is the `run_config.yaml`, where:
 * `fasta`: provide path to protein fasta file
